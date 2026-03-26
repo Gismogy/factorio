@@ -1,0 +1,10 @@
+services:
+  factorio:
+    build: ..
+    container_name: factorio
+    restart: unless-stopped
+    ports:
+      - "34197:34197/udp"
+    volumes:
+      - ./saves:/data/saves
+      - ./config:/data/config

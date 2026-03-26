@@ -1,0 +1,15 @@
+{
+  "name": "The Girlie Squad",
+  "description": "Gismogy & Trxnce World",
+  "tags": ["Girls", "Trans", "vanilla"],
+
+  "visibility": {
+    "public": false,
+    "lan": true
+  },
+  "max_players": 10,
+  "require_user_verification": true,
+  "autosave_interval": 10,
+  "autosave_slots": 5,
+  "game_port": 34197
+}
